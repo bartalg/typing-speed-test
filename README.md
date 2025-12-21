@@ -1,5 +1,7 @@
 This project showcases the typing speed test.
 
+You can see it live on: https://bartalg.github.io/typing-speed-test/
+
 We use an array of preset words that is shuffled before being displayed.
 
 We handle typing over the displayed text indicating correct letters with green colour and incorrect letters with red colour.
